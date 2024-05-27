@@ -111,7 +111,7 @@ int main()
 $$
 (a + b)^k = \sum_{i=1}^n C_{n}^{i} * a^i * b^j，其中i+j=n
 $$
-<img src="D:\aaa_lunwen\lqb\res\erxiangshi.png" style="zoom: 67%;" />
+<img src=".\res\erxiangshi.png" style="zoom: 67%;" />
 
 题目链接：https://www.acwing.com/problem/content/213/
 
@@ -163,7 +163,7 @@ int main()
 
 题目链接：https://www.luogu.com.cn/problem/P1775
 
-<img src="D:\aaa_lunwen\lqb\res\shizihebing.png" style="zoom:67%;" />
+<img src=".\res\shizihebing.png" style="zoom:67%;" />
 
 ```c++
 #include <iostream>
@@ -212,7 +212,7 @@ int main()
 
 题目链接：https://www.luogu.com.cn/problem/P5569
 
-<img src="D:\aaa_lunwen\lqb\res\shizi2.png" style="zoom:67%;" />
+<img src=".\res\shizi2.png" style="zoom:67%;" />
 
 ```c++
 ```
@@ -225,7 +225,7 @@ int main()
 
 ### 1.货币系统
 
-<img src="D:\aaa_lunwen\lqb\res\bb01.png" style="zoom:67%;" />
+<img src=".\res\bb01.png" style="zoom:67%;" />
 
 ```c++
 #include <iostream>
@@ -376,7 +376,7 @@ int main()
 
 ### 4.包子凑数
 
-<img src="D:\aaa_lunwen\lqb\res\baozi.png" style="zoom: 50%;" />
+<img src=".\res\baozi.png" style="zoom: 50%;" />
 
 ```c++
 #include <iostream>
@@ -430,7 +430,7 @@ int main()
 
 ### 5.砝码称重
 
-<img src="D:\aaa_lunwen\lqb\res\fama.png" style="zoom: 50%;" />
+<img src=".\res\fama.png" style="zoom: 50%;" />
 
 ```c++
 #include <iostream>
@@ -479,7 +479,7 @@ int main()
 
 较为 特殊
 
-<img src="D:\aaa_lunwen\lqb\res\bs.png" style="zoom:60%;" />
+<img src=".\res\bs.png" style="zoom:60%;" />
 
 ```c++
 // 枚举优化

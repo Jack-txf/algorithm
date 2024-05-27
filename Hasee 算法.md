@@ -5,9 +5,10 @@
 ## 1.求和
 
 <center>
-    <img src="D:\my_note\algorithm-git\imgs\qiuhe01.png" style="zoom:40%;" />
-    <img src="D:\my_note\algorithm-git\imgs\qiuhe02.png" style="zoom:40%;" />
+    <img src=".\imgs\qiuhe01.png" style="zoom:40%;" />
+    <img src=".\imgs\qiuhe02.png" style="zoom:40%;" />
 </center>
+
 
 ```c++
 #include <iostream>
@@ -105,7 +106,7 @@ int main()
 
 ## 2.点的距离
 
-<img src="D:\my_note\algorithm-git\imgs\dianjuli.png" style="zoom:55%;" />
+<img src=".\imgs\dianjuli.png" style="zoom:55%;" />
 
 ```c++
 ```
