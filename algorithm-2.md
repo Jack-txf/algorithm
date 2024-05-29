@@ -101,6 +101,100 @@ int main()
 
 
 
+==**综合**==
+
+需求：
+
+文件内容读取
+
+```txt
+jack 2020-3-29 10:25:30 do
+txf 2020-3-29 10:30:30 haha
+hk 2020-4-29 10:06:30 op
+ckl 2020-3-29 10:12:30 op
+mary 2020-3-27 10:59:30 code
+```
+
+```c++
+#include <iostream>
+#include <fstream>
+#include <sstream>
+#include <vector>
+#include <string>
+
+using namespace std;
+
+// 自定义的结构体
+struct Log {
+    string name;
+    int y, m, d;
+    int hou, min, sec;
+    string thing;
+};
+
+// 函数用于解析日期时间字符串
+bool parseDateTime(const string& ymdStr, const string& hmsStr,
+	int& y, int& m, int& d, int& h, int& min, int& sec) {
+    istringstream iss(ymdStr), iss2(hmsStr);
+    char dash, colon, kong;
+    if (!(iss >> y >> dash >> m >> dash >> d >> ws)) return false;
+    if (!(iss2 >> h >> colon >> min >> colon >> sec)) return false;
+    return true;
+}
+
+// 函数用于从文件中读取数据到vector<Log>
+vector<Log> readLogsFromFile(const string& filename) {
+    vector<Log> logs;
+    ifstream file(filename);
+    if (!file.is_open()) {
+        cerr << "无法打开文件: " << filename << endl;
+        return logs;
+    }
+
+    string line;
+    while (getline(file, line)) {
+        Log log;
+        istringstream iss(line);
+        if (!(iss >> log.name >> ws)) { // 读取name并忽略任何前置空白
+            continue; // 如果name读取失败，则跳过该行
+        }
+
+        string ymdStr, hmsStr;
+        if (!(iss >> ymdStr >> ws >> hmsStr >> log.thing)) { // 读取日期时间和thing
+            continue; // 如果日期时间或thing读取失败，则跳过该行
+        }
+
+        // 解析日期时间
+        if (!parseDateTime(ymdStr, hmsStr, log.y, log.m, log.d, log.hou, log.min, log.sec)) {
+            continue; // 如果日期时间解析失败，则跳过该行
+        }
+        
+        // 将解析的log添加到vector中
+        logs.push_back(log);
+    }
+
+    file.close();
+    return logs;
+}
+
+int main() {
+    string filename = "D:\\c_cpp\\algorithm2\\file.txt"; // 假设你的文件名是logs.txt
+    vector<Log> logs = readLogsFromFile(filename);
+
+    // 输出读取到的logs
+    for (const auto& log : logs) {
+        cout << log.name << " "
+             << log.y << "-" << log.m << "-" << log.d << " "
+             << log.hou << ":" << log.min << ":" << log.sec << " "
+             << log.thing << endl;
+    }
+
+    return 0;
+}
+```
+
+`std::ws`用于跳过输入流中的前导空白字符（包括空格、制表符、换行符等）。当你从输入流中读取数据时，这非常有用，特别是当你想要跳过字符串开始处的任何空白字符时。
+
 
 
 ## ①数学定理
