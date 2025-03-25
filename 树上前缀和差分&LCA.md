@@ -2,6 +2,18 @@
 
 # 1.树上差分前缀和
 
+
+
+```java
+根据我们点权的前缀和sum[x] + sum[y] - sum[LCA(x, y)] - sum[fa[LCA(x,y)]]
+那么我们点权的差分 则写成 的d[x] ++, d[y] ++, d[LCA(x, y)] --, d[fa[LCA(x, y)]] --;
+     
+ 而同理 对于边权的差分 sum[x] + sum[y] - 2 * sum[LCA(x, y)]
+那么我们边权的差分 可以写成 d[x] ++, d[y] ++, d[LCA(x, y)] -= 2;
+```
+
+
+
 ## 1.求和
 
 <center>
